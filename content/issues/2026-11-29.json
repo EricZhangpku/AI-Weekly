@@ -1,0 +1,38 @@
+{
+  "slug": "2026-11-29",
+  "title": "循环推理与科学代理，开始接受真实任务检验",
+  "subtitle": "智谱用共享权重循环增加计算深度；OpenAI 公布 GPT-6 系列蛋白设计研究，上海 AI 实验室开放医疗多模态模型，Claude Ship 把代理接入代码交付流程",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "published": "2026-11-30",
+  "summary": "本周没有多家头部厂商集中发布通用大模型。智谱发布 GLM-5.4，首次把 Loop Transformer 用于旗舰模型；现有等参数消融来自 30B 版本，旗舰模型尚无公开标准基准分数。上海 AI 实验室开放 35B/3B 激活的 Sage-Med-Preview，团队报告其 31 项医疗多模态基准平均分为 58.26，并在图像理解、报告生成与知识推理上呈现不同强弱。OpenAI 公布 GPT-6 系列参与蛋白设计的计算评测与合作实验：内部模型在 MotifBench 结构支架任务中达 43.7%，GPT-6.2 候选的合作实验中 322 个有 35 个出现结合信号。Anthropic 推出 Claude Ship 测试版，Google Gemini API 增加文件切片功能。欧洲本周未核实到同等级的头部新模型发布。",
+  "tags": [
+    "基础模型",
+    "智能体",
+    "AI4S / STEM",
+    "AI4Chem / AI4Phys"
+  ],
+  "highlights": [
+    {
+      "region": "美国",
+      "label": "US / SCIENCE & AGENTS",
+      "title": "蛋白设计研究、代码交付代理与文件切片",
+      "text": "OpenAI 报告 GPT-6 系列蛋白设计结果；Anthropic 上线 Claude Ship 测试版，Google 为 Gemini API 增加文件切片。",
+      "anchor": "section-3"
+    },
+    {
+      "region": "中国",
+      "label": "CN / LOOP TRANSFORMER",
+      "title": "GLM-5.4 以循环层扩展推理深度",
+      "text": "GLM-5.4 采用循环层；上海 AI 实验室开放医疗多模态模型 Sage-Med，医疗 benchmark 结果由模型团队报告。",
+      "anchor": "section-4"
+    },
+    {
+      "region": "欧洲",
+      "label": "EU / MODEL WATCH",
+      "title": "本周未见已核实的旗舰模型发布",
+      "text": "Mistral 官方新闻列表未显示本周的新模型或架构发布，旧模型不重复计入。",
+      "anchor": "section-5"
+    }
+  ]
+}
