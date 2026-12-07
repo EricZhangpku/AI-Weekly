@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-06",
+  "title": "推理系统走向工作流，科学模型开始对接实验与仿真",
+  "subtitle": "MiniMax M4 协同优化注意力、缓存与强化学习；Qwen4 开放权重，Mistral Crashtral 与 NVIDIA CodonFM 把模型带入物理和 RNA 设计",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "published": "2026-12-07",
+  "summary": "本周模型进展集中在真实工作负载：MiniMax 发布 2.74T 参数、66B 激活的 M4，以 MSA2 稀疏注意力和 MFlashKV 缓存卸载优化推理；Artificial Analysis 给出独立 Intelligence Index 47 与 Terminal-Bench 4.1 56.1%，API 标价为输入 $0.80、输出 $3.10/百万 token。阿里开放 Qwen4-35B-A3B；Meta 的 2.5B MobileLLM-R2 论文报告 SWE-Bench Verified 30.9%；Amazon 发布 1.1T 参数开放权重模型 Ergo，披露 DeepSWE 74.2% 与独立 AutomationBench-AA 70.0%。AI4S 方面，Mistral Crashtral 以 4 万次仿真预训练整车碰撞预测模型，论文报告在细 10 倍网格达到约 3% 相对误差时可少用 18 倍微调数据；NVIDIA 与 Arc Institute 的 CodonFM 5B 则报告 A549 细胞中 GFP 近 4 倍、荧光素酶约 2 倍表达结果。DeepSeek 公布按风险等级调整权重发布方式的政策；GLM-5.4 本周新增 Bedrock 渠道。重要数字均区分独立评测、论文作者结果与厂商自述。",
+  "tags": [
+    "基础模型",
+    "智能体",
+    "AI4S / STEM",
+    "AI4Chem / AI4Phys"
+  ],
+  "highlights": [
+    {
+      "region": "美国",
+      "label": "US / SMALL MODELS & SCIENCE",
+      "title": "小模型学会工具轨迹，RNA 模型开放权重",
+      "text": "Amazon Ergo 开放权重并披露代码代理评测；Meta 发布 MobileLLM-R2 研究，NVIDIA 与 Arc Institute 开放 CodonFM 5B。",
+      "anchor": "section-3"
+    },
+    {
+      "region": "中国",
+      "label": "CN / OPEN WEIGHTS & INFERENCE",
+      "title": "Qwen4 开放，MiniMax M4 优化完整推理栈",
+      "text": "Qwen4-35B-A3B 采用线性与稀疏注意力混合；M4 将注意力、KV cache 卸载与强化学习集群协同设计，DeepSeek 发布风险管理政策。",
+      "anchor": "section-7"
+    },
+    {
+      "region": "欧洲",
+      "label": "EU / PHYSICS AI",
+      "title": "Mistral 发布整车碰撞物理模型预览",
+      "text": "Crashtral 以仿真数据学习车辆碰撞轨迹；论文报告跨车辆与网格分辨率迁移，权重预计 2027 年 1 月开放。",
+      "anchor": "section-12"
+    }
+  ]
+}
