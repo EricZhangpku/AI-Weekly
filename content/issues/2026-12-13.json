@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-13",
+  "title": "代理走向长任务，科学 AI 开始接受流程级检验",
+  "subtitle": "GPT‑6.3 Astra 扩展音视频与持续执行；Qwen‑SVG、Vidu S3 与 MFlashKV 展示中国团队的多模态和推理系统路线",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "published": "2026-12-14",
+  "summary": "本周焦点从单轮问答转向更长的工作流：OpenAI 发布 GPT‑6.3 Astra，披露代理编程、专业工作与科学终端任务成绩及任务成本；Meta 的 Muse Ember 1.1 提高代理与代码基准表现，并公布任务成本下降数据。Google 推出 Nano Banana 3 的局部/分层编辑和两款语音识别模型，Cohere 同步开放 2B 与 450M 转写权重。中国方面，阿里发布 HappyWan 并公开 Qwen‑SVG 报告，生数开放 Vidu S3，MiniMax 开源依赖 M4 稀疏注意力的 SSD 缓存系统 MFlashKV。NeurIPS 期间 NVIDIA 展示连续扩散语言模型，级联强化学习论文获最佳论文奖。AI4S 重点是 AlphaFold Kinome 的激酶候选排序与 CryoAnalysisBench 的冷冻电镜代理评测；分数、成本与产品能力分别注明公司自报、论文作者结果和外部评测。",
+  "tags": [
+    "多模态与生成",
+    "推理系统",
+    "AI4S / STEM",
+    "AI4Chem / AI4Phys"
+  ],
+  "highlights": [
+    {
+      "region": "美国与北美",
+      "label": "US / MODELS & RESEARCH",
+      "title": "Astra 把代理推向更长任务，AI4S 开始流程化评测",
+      "text": "OpenAI 更新多模态与持久模式；Google、Cohere 推出语音模型，Anthropic 发布预训练数据与对齐研究。",
+      "anchor": "section-3"
+    },
+    {
+      "region": "中国",
+      "label": "CN / VIDEO & INFERENCE",
+      "title": "视频生成、代码式多模态与 SSD 推理并进",
+      "text": "阿里推出 HappyWan、公开 Qwen‑SVG 报告；生数开放 Vidu S3；MiniMax 以 MFlashKV 协同设计模型与存储。",
+      "anchor": "section-11"
+    },
+    {
+      "region": "欧洲",
+      "label": "EU / PHYSICAL AI",
+      "title": "Black Forest Labs 收购机器人学习团队",
+      "text": "德国 BFL 收购瑞士 mimic robotics，成立机器人部门；这是战略整合动态，尚无可比较的模型性能结果。",
+      "anchor": "section-16"
+    }
+  ]
+}
