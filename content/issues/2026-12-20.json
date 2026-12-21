@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-20",
+  "title": "模型比拼执行效率，科学代理开始接受实验数据检验",
+  "subtitle": "DeepSeek 与 Mistral 更新开放权重；Gemini、OpenAI 和 Meta 改进实时交互与代理任务；核磁解析研究展示验证器的作用",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "published": "2026-12-21",
+  "summary": "OpenAI 的 Skydive 用连续画面替代截图循环，Google 的 Helium 强调输出效率，Meta 发布 30B Muse Glimmer 1.5。DeepSeek V4.1 Flash 改进工具调用，Mistral 与 NVIDIA 合作推出 Nano 和 Flash 预览权重。科学专题关注 Google 的核磁结构解析代理、DiscoverPhysics 的模拟实验评测与地热、聚变材料数据需求。文中区分厂商自测、论文结果和研究判断，并列出关键评测条件。",
+  "tags": [
+    "多模态与生成",
+    "推理系统",
+    "AI4S / STEM",
+    "AI4Chem / AI4Phys"
+  ],
+  "highlights": [
+    {
+      "region": "美国与北美",
+      "label": "US / AGENTS & MODELS",
+      "title": "实时交互与模型效率进入竞争",
+      "text": "OpenAI 推出 Skydive，Google 发布 Helium 与实时语音模型，Meta 更新 30B Glimmer。",
+      "anchor": "section-3"
+    },
+    {
+      "region": "中国",
+      "label": "CN / OPEN WEIGHTS",
+      "title": "DeepSeek 改进长任务，商汤与腾讯更新多模态",
+      "text": "V4.1 Flash 1214 开放 MIT 权重；商汤展示代码驱动 3D，腾讯更新语音识别。",
+      "anchor": "section-12"
+    },
+    {
+      "region": "欧洲",
+      "label": "EU / OPEN MODELS",
+      "title": "Mistral 与 NVIDIA 推出 5 系列预览权重",
+      "text": "Nano 和 Flash 分别激活约 7B 与 24B 参数，许可包含商业使用条件。",
+      "anchor": "section-16"
+    }
+  ]
+}
