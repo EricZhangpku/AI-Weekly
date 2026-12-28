@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-27",
+  "title": "通用模型升级，科学研究访问与开放协作并行",
+  "subtitle": "Claude 5.6 更新编码与科学任务表现，GPT-Ada 通过 Voyager 向合作方开放；中国多模态模型与 Mistral 科学计划同步推进",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "published": "2026-12-28",
+  "summary": "Anthropic 发布 Opus 与 Sonnet 5.6，并回顾 AI 自我改进等待期试点。OpenAI 向选定合作方开放 GPT-Ada，公布物理研究案例。中国厂商更新多模态模型，Mistral 推出语音预览并成立科学研究团队。",
+  "tags": [
+    "多模态与生成",
+    "推理系统",
+    "AI4S / STEM",
+    "AI4Chem / AI4Phys"
+  ],
+  "highlights": [
+    {
+      "region": "美国",
+      "label": "US / MODELS & RESEARCH",
+      "title": "Claude 5.6 与 GPT-Ada 分别面向通用和合作研究",
+      "text": "Claude 更新编码与科学任务成绩，OpenAI 通过 Voyager 提供 GPT-Ada。",
+      "anchor": "section-3"
+    },
+    {
+      "region": "中国",
+      "label": "CN / MULTIMODAL",
+      "title": "多模态模型扩展长上下文",
+      "text": "腾讯、月之暗面与蚂蚁更新模型，分别采用不同的计算和开放策略。",
+      "anchor": "section-8"
+    },
+    {
+      "region": "欧洲",
+      "label": "EU / OPEN SCIENCE",
+      "title": "Mistral 发布语音模型并组建科学团队",
+      "text": "Voxtral 3.1 进入公开预览，Discovery 计划与科研机构合作。",
+      "anchor": "section-12"
+    }
+  ]
+}
